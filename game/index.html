@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three Lanterns — a duel of oil &amp; omen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="river"></div>
+
+  <header id="topbar">
+    <div class="brand">🏮 THREE LANTERNS</div>
+    <div id="weather" title="The omen suit strikes harder this round"></div>
+    <div id="roundbox"></div>
+    <button id="mutebtn" title="Toggle sound (M)">♪ sound on</button>
+  </header>
+
+  <section id="keeperzone">
+    <div class="portrait" id="keeperportrait">
+      <div class="face">🕯️</div>
+      <div class="pname">THE KEEPER</div>
+      <div class="oil" id="keeperoil"></div>
+      <div class="deckcount" id="keeperdeck"></div>
+    </div>
+    <div id="keeperhand" aria-label="Keeper hand"></div>
+    <div id="intent"></div>
+  </section>
+
+  <main id="lanes"></main>
+
+  <section id="playerzone">
+    <div class="portrait" id="playerportrait">
+      <div class="face">🧭</div>
+      <div class="pname">YOU</div>
+      <div class="oil" id="playeroil"></div>
+      <div class="deckcount" id="playerdeck"></div>
+    </div>
+    <div id="hand" aria-label="Your hand"></div>
+    <div id="controls">
+      <div id="flamebox"></div>
+      <button id="kindlebtn" title="Discard the selected card for +1 flame (once per turn)">🔥 Kindle</button>
+      <button id="endbtn" title="End your turn (Space)">End turn ▸</button>
+      <div id="hint">Click a card, then a lane. Keys 1–7 select, Q/W/E play, Space ends.</div>
+    </div>
+  </section>
+
+  <aside id="log"></aside>
+  <div id="banner"></div>
+  <div id="fxlayer"></div>
+
+  <div id="overlay"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
